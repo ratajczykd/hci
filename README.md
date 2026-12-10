@@ -91,7 +91,8 @@ with open("litery_czas.txt", "a") as f:
 
 ## 📅 Terminy
 
-- **8 i 12 stycznia 2027 r.** – przygotowanie programu (liter lub bodźców) na zajęcia z rejestracją danych  
+- **8 i 12 stycznia 2027 r.** – przygotowanie programu (liter lub bodźców) na zajęcia z rejestracją danych
+- **13 i 14 stycznia 2027 r** - nieobowiązkowe konsultacje projektowe między godziną 14:00 i 16:00 (umawianie mailowe)
 - **20 stycznia 2027 r.** – termin oddania projektu
 
 ---
