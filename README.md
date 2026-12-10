@@ -92,7 +92,7 @@ with open("litery_czas.txt", "a") as f:
 ## 📅 Terminy
 
 - **8 i 12 stycznia 2027 r.** – przygotowanie programu (liter lub bodźców) na zajęcia z rejestracją danych  
-- ** 20 stycznia 2027 r.** – termin oddania projektu
+- **20 stycznia 2027 r.** – termin oddania projektu
 
 ---
 
