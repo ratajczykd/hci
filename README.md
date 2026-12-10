@@ -41,7 +41,7 @@ Oceny wystawiane są na podstawie **zadań** wykonywanych w trakcie zajęć lub 
 |7.|	Elementy Human-Robot Interaction 2	| 13/17.11.26 |	-	|	-	|
 |8.| Elementy Human-Robot Interaction 3 | 20/24.11.26 | - | - |
 |9.|	Analiza sygnałów 1 | 4/8.12.26	|	- |	-	|
-|10.|	Analiza sygnałów 2	| 11/15.12.26 |	Praca na zajęciach/domowa	|	2 |
+|10.|	Analiza sygnałów 2	| 11/15.12.26 |	Praca domowa	|	2 |
 |11.| Wykrywanie mrugnięć | 18/22.12.26 | - | - |
 |12.|	Zbieranie danych do projektu	| 8/12.01.27 |	-	|	-	|
 |13.| Konsultacje projektowe	| 13-14.01.27 | -	|	-	|
