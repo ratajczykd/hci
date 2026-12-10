@@ -46,7 +46,7 @@ Oceny wystawiane są na podstawie **zadań** wykonywanych w trakcie zajęć lub 
 |12.|	Zbieranie danych do projektu	| 8/12.01.27 |	-	|	-	|
 |13.| Konsultacje projektowe	| 13-14.01.27 | -	|	-	|
 |14.|	ERP	| 15/19.01.27 |	-	| -	|
-|15.|	Poprawka	| 22/26.01.27 |	-	|	-	|
+|15.|	Poprawka	| 26.01.27 |	-	|	-	|
 |   |   |   | Wejściówki | 9 |
 |   |	  |  	| Projekt | 12 |
 |  	|	  |  	| **Suma** | **30** |
@@ -70,7 +70,7 @@ Należy dopasować momenty mrugnięć do liter i sprawdzić, jakie słowo zosta�
 Projekt koncentruje się na **analizie danych i dekodowaniu offline**.
 
 ### Co przygotować przed zbieraniem danych
-Do zajęć **18 i 22 grudnia 2025 r.** należy przygotować **program do wyświetlania liter**, który:
+Do zajęć **8 i 12 stycznia 2027 r.** należy przygotować **program do wyświetlania liter**, który:
 - wyświetla kolejne litery alfabetu w pętli (np. co 1 sekundę; z uwzględnionymi przerwami na swobodne mruganie) 
 - zapisuje literę i czas jej wyświetlenia do pliku `litery_czas.txt`:
 ```python
@@ -91,8 +91,8 @@ with open("litery_czas.txt", "a") as f:
 
 ## 📅 Terminy
 
-- **18 i 22 grudnia 2026 r.** – przygotowanie programu (liter lub bodźców) na zajęcia z rejestracją danych  
-- **15 stycznia 2027 r.** – termin oddania projektu
+- **8 i 12 stycznia 2027 r.** – przygotowanie programu (liter lub bodźców) na zajęcia z rejestracją danych  
+- ** 20 stycznia 2027 r.** – termin oddania projektu
 
 ---
 
